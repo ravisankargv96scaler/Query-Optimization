@@ -1,0 +1,5 @@
+{
+  "name": "50-DB Optimizer Pro",
+  "description": "An interactive educational tool visualizing database query optimization concepts like Indexing, Execution Plans, and SARGability.",
+  "requestFramePermissions": []
+}
